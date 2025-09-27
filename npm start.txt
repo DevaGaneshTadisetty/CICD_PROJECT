@@ -1,0 +1,9 @@
+npm start: 
+sql: 
+mysql -u root -p
+
+password:root
+
+show databases;
+use digitalwallet;
+show tables;
